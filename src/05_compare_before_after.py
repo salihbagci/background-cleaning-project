@@ -3,7 +3,7 @@ import cv2
 import numpy as np
 
 FRAME_BEFORE = "data/frames/frame_00010.jpg"
-FRAME_AFTER  = "outputs/cleaned_frames/clean_00010.jpg"
+FRAME_AFTER  = "outputs/cleaned_frames_v2/clean_00010.jpg"
 OUT_PATH = "outputs/comparisons/before_after.jpg"
 
 os.makedirs("outputs/comparisons", exist_ok=True)
