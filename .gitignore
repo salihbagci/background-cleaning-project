@@ -11,3 +11,7 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Generated artifacts (existing tracked files remain unchanged)
+data/frames/
+outputs/
